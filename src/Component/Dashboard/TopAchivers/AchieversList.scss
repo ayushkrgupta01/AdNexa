@@ -1,0 +1,71 @@
+.achievers-card {
+
+  .achievers-table {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #eee;
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+
+      thead {
+        background: #ff6600;
+        color: #fff;
+
+        th {
+          padding: 12px;
+          font-size: 14px;
+          text-align: center;
+          font-weight: 600;
+              color: #fff;
+        }
+      }
+
+      tbody {
+        tr {
+          font-size: 14px;
+          text-align: center;
+          transition: background 0.3s;
+
+          &:nth-child(odd) {
+            background: #fafafa;
+          }
+          &:nth-child(even) {
+            background: #fff;
+          }
+
+          &:hover {
+            background: #fff5eb;
+          }
+
+          td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+
+            &.rank {
+              font-weight: 600;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 6px;
+            }
+
+            .profile-img {
+              width: 35px;
+              height: 35px;
+              border-radius: 50%;
+              object-fit: cover;
+              border: 2px solid #ff6600;
+            }
+          }
+        }
+      }
+    }
+
+    .achievers-body {
+      max-height: 220px; // scroll area
+      overflow: hidden;
+    }
+  }
+}

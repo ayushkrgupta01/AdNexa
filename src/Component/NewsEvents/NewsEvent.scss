@@ -1,0 +1,174 @@
+/* Container for all cards */
+.cards-wrapper {
+  margin: 24px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Single card */
+.card-container {
+  background: #fff;
+  border-radius: 8px;
+//   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  border: 1px solid #eee;
+}
+
+.card-heading {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 20px 0 20px;
+  color: #333;
+}
+
+.card-content {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding: 14px 20px;
+}
+
+.card-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  background: #000;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+/* Right side details */
+.card-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-desc {
+  margin: 0;
+  color: #555;
+  line-height: 1.35;
+  @media screen and (max-width: 540px) {
+    font-size: 12px;
+  }
+}
+
+.read-more-btn {
+  margin-top: 12px;
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(90deg, #ff8a00, #ff5f00);
+  color: white;
+  width: max-content;
+  @media screen and (max-width: 540px) {
+    font-size: 12px;
+    padding: 6px 10px;
+    
+  }
+}
+
+/* Footer date bar */
+.card-footer {
+  background: #f3f3f3;
+  padding: 10px 20px;
+  color: #6b6b6b;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  @media screen and (max-width: 540px) {
+    font-size: 12px;
+    padding: 8px 14px;
+    
+  }
+}
+
+/* Popup overlay & content */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.popup-content {
+  background: #ffffff;
+  border-radius: 10px;
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+/* Left text area in popup */
+.popup-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.popup-left h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.popup-left p {
+  margin: 0;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Right image area in popup */
+.popup-right {
+  width: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Close btn */
+.close-btn {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #ff5f00;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 700px) {
+  .card-content {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .popup-content {
+    flex-direction: column;
+    max-width: 420px;
+  }
+
+  .popup-right {
+    width: 100%;
+  }
+}
